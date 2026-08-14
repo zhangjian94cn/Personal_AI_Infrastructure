@@ -1,5 +1,6 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "telos-dashboard-template",
@@ -23,7 +24,7 @@
         "tailwindcss": "^4.1.15",
       },
       "peerDependencies": {
-        "typescript": "^5",
+        "typescript": "^7.0.0",
       },
     },
   },
